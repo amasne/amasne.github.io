@@ -18,14 +18,13 @@
 - **固定短链接**：通过 `hexo-abbrlink`（CRC16）生成稳定的文章永久链接（`posts/:abbrlink.html`），重命名文件不影响已有 URL
 - **搜索与索引**：内置本地全文搜索（`search.json`）、Atom RSS 订阅（`atom.xml`）及 ISO 8601 标准站点地图（`sitemap.xml`）
 - **轻量注入扩展**：通过 `scripts/` 目录下的 Hexo Injector 脚本按需注入自定义 CSS、统计代码及纯前端 CDN 版 Live2D 看板娘（零额外 npm 依赖）
-- **自动化部署**：GitHub Actions（Node.js 22）自动执行 `npm ci && npm run build` 并将静态产物推送至 `gh-pages` 分支，同时由 Dependabot 自动巡检依赖更新
+- **自动化部署**：GitHub Actions（Node.js 22）自动执行 `npm ci && npm run build` 并将静态产物推送至 `gh-pages` 分支
 
 ## 目录结构
 
 ```text
 .
 ├── .github/
-│   ├── dependabot.yml        # Dependabot 依赖自动更新配置
 │   └── workflows/
 │       └── pages.yml         # GitHub Pages 自动构建与部署工作流
 ├── scaffolds/                # Hexo 文章/页面模板（post / page / draft）
